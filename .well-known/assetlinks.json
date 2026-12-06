@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.mondalshrijan6_pixel.twa",
+        "sha256_cert_fingerprints": ["03:E7:28:53:57:9A:53:5E:6D:27:60:17:E2:89:68:76:28:B7:5F:EA:3F:CB:B6:7E:F7:41:2D:B9:3A:CD:B8:A9"]
+      }
+    }]
